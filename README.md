@@ -5,7 +5,7 @@ This project implements an event-driven, serverless image processing pipeline us
 When an image is uploaded to an S3 source bucket, an S3 ObjectCreated event automatically triggers a Lambda function that validates, processes, and generates a resized thumbnail in a separate destination bucket.
 
 ## Architecture
-![Architecture](architecture.png)
+![Architecture](Architecture.png)
 
 ## AWS Services Used
 - Amazon S3 (source and destination buckets)
